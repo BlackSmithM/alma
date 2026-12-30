@@ -3024,6 +3024,7 @@
         "speechProviders": {
             "provider": "プロバイダー",
             "whisperLocal": "ローカル Whisper",
+            "tinyasrLocal": "ローカル TinyASR",
             "onDevice": "ローカル",
             "dashscope": "Qwen（DashScope）",
             "doubao": "Doubao（Volcengine）",

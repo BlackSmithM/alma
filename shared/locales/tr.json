@@ -3044,6 +3044,7 @@
     "speechProviders": {
       "provider": "Sağlayıcı",
       "whisperLocal": "Cihaz içi Whisper",
+      "tinyasrLocal": "Cihaz içi TinyASR",
       "onDevice": "Cihaz içi",
       "dashscope": "Qwen (DashScope)",
       "doubao": "Doubao (Volcengine)",
